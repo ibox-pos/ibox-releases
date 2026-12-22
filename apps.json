@@ -1,12 +1,12 @@
 {
     "android": {
         "version": "2.1.1",
-        "released_at": "2026-12-4",
+        "released_at": "2026-12-04",
         "store_url": "https://play.google.com/store/apps/details?id=one.smpro.sdpro_mobile_pos&pcampaignid=web_app"
     },
     "ios": {
         "version": "2.1.1",
-        "released_at": "2026-12-5",
+        "released_at": "2026-12-05",
         "store_url": "https://apps.apple.com/us/app/ibox-io/id1663454152"
     },
     "windows": {
